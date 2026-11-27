@@ -13,6 +13,7 @@ nothing: no jump, no toast, no focus change.
 | `alt-j` | `no-wrap-navigation.space-next` | Next space (down); no-op on the last |
 | `alt-h` | `no-wrap-navigation.tab-prev` | Previous tab (left) in the current space; no-op on the first |
 | `alt-l` | `no-wrap-navigation.tab-next` | Next tab (right) in the current space; no-op on the last |
+| `alt-0` | `no-wrap-navigation.first` | Jump to the first space and its first tab |
 
 Tabs are navigated within the shown space only, in the order Herdr lists
 them, skipping settled tabs exactly like the native commands. Spaces follow

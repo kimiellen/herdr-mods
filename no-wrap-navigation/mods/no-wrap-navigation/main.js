@@ -20,6 +20,14 @@ function moveTab(delta) {
   if (tab) run("tab.select", { id: tab.id });
 }
 
+function goFirst() {
+  const space = spaces()[0];
+  if (!space) return;
+  run("space.select", { id: space.id });
+  const tab = space.tabs.filter((t) => !t.settled)[0];
+  if (tab) run("tab.select", { id: tab.id });
+}
+
 export default class NoWrapNavigation extends View {
   init(_props, cx) {
     if (checking()) return;
@@ -30,6 +38,7 @@ export default class NoWrapNavigation extends View {
         else if (command === "space-next") moveSpace(1);
         else if (command === "tab-prev") moveTab(-1);
         else if (command === "tab-next") moveTab(1);
+        else if (command === "first") goFirst();
       }
     });
   }

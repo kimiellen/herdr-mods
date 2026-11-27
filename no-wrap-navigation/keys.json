@@ -3,6 +3,7 @@
     "alt-k": "no-wrap-navigation.space-prev",
     "alt-j": "no-wrap-navigation.space-next",
     "alt-h": "no-wrap-navigation.tab-prev",
-    "alt-l": "no-wrap-navigation.tab-next"
+    "alt-l": "no-wrap-navigation.tab-next",
+    "alt-0": "no-wrap-navigation.first"
   }
 }
